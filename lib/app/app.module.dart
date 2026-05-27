@@ -1,7 +1,5 @@
 import 'package:flutter_modular/flutter_modular.dart';
-
-import 'package:fbm/modules/post/post.module.dart';
-import 'package:fbm/app/presentation/view/splash.page.dart';
+import '../../modules/conversion/ui/conversion_page.dart';
 
 class AppModule extends Module {
   @override
@@ -9,7 +7,6 @@ class AppModule extends Module {
 
   @override
   List<ModularRoute> get routes => [
-    ChildRoute('/', child: (context, args) => const SplashPage()),
-    ModuleRoute('/posts/', module: PostModule())
-  ];
+        ChildRoute('/', child: (context, args) => const KonversiSuhu()),
+      ];
 }
